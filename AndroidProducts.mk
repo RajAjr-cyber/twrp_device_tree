@@ -6,9 +6,9 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/omni_MKDA.mk
+    $(LOCAL_DIR)/twrp_MKDA.mk
 
 COMMON_LUNCH_CHOICES := \
-    omni_MKDA-user \
-    omni_MKDA-userdebug \
-    omni_MKDA-eng
+    twrp_MKDA-user \
+    twrp_MKDA-userdebug \
+    twrp_MKDA-eng

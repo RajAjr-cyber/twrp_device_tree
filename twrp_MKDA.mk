@@ -16,7 +16,7 @@ $(call inherit-product, vendor/omni/config/common.mk)
 $(call inherit-product, device/hmd/MKDA/device.mk)
 
 PRODUCT_DEVICE := MKDA
-PRODUCT_NAME := omni_MKDA
+PRODUCT_NAME := twrp_MKDA
 PRODUCT_BRAND := Nokia
 PRODUCT_MODEL := Nokia C32
 PRODUCT_MANUFACTURER := hmd
